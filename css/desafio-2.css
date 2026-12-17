@@ -1,5 +1,10 @@
 @charset "UTF-8";
 
+.row>* {
+    padding-left: 0rem;
+    padding-right: 0rem;
+}
+
 .attribution { 
     font-size: 0.6875rem; 
     text-align: center; 
@@ -7,4 +12,122 @@
 
 .attribution a { 
     color: hsl(228, 45%, 44%); 
+}
+
+h2 {
+    font-size: 1rem;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 500;
+}
+
+p {
+    font-size: 1.3rem;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 600;
+}
+
+span {
+    font-family: "Barlow Semi Condensed", sans-serif;
+}
+
+blockquote {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 500;
+}
+
+.white {
+    color: white;
+}
+
+.purple-light {
+    color: hsl(260, 100%, 95%);
+}
+
+.purple {
+    color: hsl(264, 82%, 80%);
+}
+
+.gray-lightl {
+    color: hsl(214, 17%, 92%);
+}
+
+.gray-light {
+    color: hsl(0, 0%, 81%);
+}
+
+.gray {
+    color: hsl(224, 10%, 45%);
+}
+
+.gray-dark {
+    color: hsl(217, 19%, 35%);
+}
+
+.dark-blue {
+    color: hsl(219, 29%, 14%);
+}
+
+.container-principal {
+    display: flex;
+}
+
+.cont-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cont-2 {
+    display: flex;
+}
+
+img {
+    border-radius: 4rem;
+    width: 2rem;
+    height: 2rem;
+    align-self: center;
+}
+
+.card-header {
+    display: flex;
+    gap: 1rem;
+}
+
+.universal {
+    padding: 2rem;
+    margin: 1rem;
+    border-radius: 0.5rem;
+    box-shadow: 1rem 1rem 1rem 1rem rgba(0, 0, 0, 0.103);
+}
+
+.primeiro {
+    background-color: hsl(263, 55%, 52%);
+}
+
+.segundo {
+    background-color: hsl(217, 19%, 35%);
+}
+
+.terceiro {
+    background-color: hsl(0, 0%, 100%);
+}
+
+.quarto {
+    background-color: hsl(219, 29%, 14%);
+}
+
+
+@media screen and (width <= 75rem) {
+    .container-principal {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cont-2 {
+        flex-direction: column;
+    }
+
+    .universal {
+        max-width: 31rem;
+    }
 }
