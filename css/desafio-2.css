@@ -75,6 +75,8 @@ blockquote {
     display: flex;
     flex-direction: column;
     align-items: center;
+    flex: 0 0 auto;
+    width: 75%;
 }
 
 .cont-2 {
@@ -121,6 +123,10 @@ img {
     .container-principal {
         flex-direction: column;
         align-items: center;
+    }
+
+    .cont-1 {
+        width: 100%;
     }
 
     .cont-2 {

@@ -31,6 +31,7 @@
 ```html
 <h2>Some HTML code I'm proud of</h2>
 <p></p>
+<blockquote></blockquote>
 ```
 ```css
 @media screen and (width <= 48rem) {
